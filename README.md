@@ -1,5 +1,3 @@
-# Dito Bagus Prasetio
-
 <p align="center">
   <a href="https://www.linkedin.com/in/ditobprasetio">
     <img src="./assets/hero-card.svg" width="100%" alt="Dito Bagus Prasetio" />
