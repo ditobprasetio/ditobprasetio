@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ditobprasetio">
-    <img src="./assets/hero-card.svg" width="100%" alt="Dito Bagus Prasetio" />
+    <img src="./assets/hero-banner.svg" width="100%" alt="Dito Bagus Prasetio" />
   </a>
 </p>
 
